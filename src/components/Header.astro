@@ -1,5 +1,6 @@
 ---
-import Bluesky from "@/img/bluesky.svg";
+import X from "@/img/x.svg";
+import LinkedIn from "@/img/linkedin.svg";
 ---
 
 <div
@@ -13,13 +14,22 @@ import Bluesky from "@/img/bluesky.svg";
             but curious to find out
         </div>
     </a>
-    <div style="view-transition-name: socials">
+    <div class="flex items-center gap-4" style="view-transition-name: socials">
         <a
-            href="https://bsky.app/profile/martinklepsch.org"
+            href="https://x.com/martinklepsch"
             target="_blank"
-            class="hover:text-[#0c84fc] hover:scale-125 duration-800 transition-all ease-out"
+            title="X"
+            class="hover:text-black hover:scale-125 duration-800 transition-all ease-out"
         >
-            <Bluesky />
+            <X />
+        </a>
+        <a
+            href="https://www.linkedin.com/in/martin-klepsch-b59134268/"
+            target="_blank"
+            title="LinkedIn"
+            class="hover:text-[#0077B5] hover:scale-125 duration-800 transition-all ease-out"
+        >
+            <LinkedIn />
         </a>
     </div>
 </div>

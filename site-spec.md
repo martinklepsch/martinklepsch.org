@@ -25,7 +25,7 @@
 
 ### 4. Presentation Layer
 - **Consistent Layout**:
-  - Header with site title + Bluesky link
+  - Header with site title + X and LinkedIn links
   - Footer with social links
   - Responsive design with Tailwind CSS (`martinklepschorg-v4.css`)
 - **Content Styling**:
